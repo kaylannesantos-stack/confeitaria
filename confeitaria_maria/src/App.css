@@ -1,0 +1,23 @@
+#root > br {
+  display: none;
+}
+
+#root > main {
+  width: min(100% - 40px, 1120px);
+  margin: 0 auto 72px;
+}
+
+#root > main:first-of-type {
+  margin-top: 52px;
+}
+
+@media (max-width: 600px) {
+  #root > main {
+    width: min(100% - 28px, 1120px);
+    margin-bottom: 48px;
+  }
+
+  #root > main:first-of-type {
+    margin-top: 32px;
+  }
+}

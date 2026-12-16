@@ -1,0 +1,37 @@
+header {
+  position: relative;
+  overflow: hidden;
+  padding: 38px max(20px, calc((100% - 1120px) / 2)) 34px;
+  text-align: left;
+  background: linear-gradient(115deg, #3d291f 0%, #573a29 58%, #684832 100%);
+}
+
+header h1 {
+  position: relative;
+  margin: 0;
+  color: #fffaf0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+header p {
+  position: relative;
+  margin: 7px 0 0;
+  color: #ead9bd;
+  font-size: 0.9rem;
+  letter-spacing: 0.025em;
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 30px 16px 28px;
+  }
+
+  header p {
+    font-size: 0.8rem;
+  }
+}

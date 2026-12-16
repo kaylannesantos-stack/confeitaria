@@ -1,0 +1,77 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #4b3529;
+  background: #fbf8f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --creme: #f0f1d8;
+  --bege: #f1efd9;
+  --bege-escuro: #dfe3b9;
+  --dourado: #c4933d;
+  --dourado-claro: #f2dfad;
+  --marrom: #684832;
+  --marrom-escuro: #3d291f;
+  --texto-suave: #766455;
+  --branco: #fffefa;
+  --sombra-suave: 0 18px 48px rgb(61 41 31 / 10%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #f3f1dc 0%, #e9edcf 52%, #f1efd8 100%);
+}
+
+#root {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--marrom-escuro);
+}
+
+p {
+  color: var(--texto-suave);
+  line-height: 1.8;
+  text-align: left;
+}
+
+::selection {
+  color: var(--marrom-escuro);
+  background: var(--dourado-claro);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

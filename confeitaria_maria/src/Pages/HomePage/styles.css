@@ -1,0 +1,50 @@
+#root > main:first-of-type {
+  width: 100vw;
+  margin-top: 0;
+  margin-left: calc(50% - 50vw);
+  padding:
+    clamp(20px, 4vw, 36px)
+    max(20px, calc((100vw - 1120px) / 2))
+    clamp(42px, 6vw, 64px);
+  text-align: left;
+  background: #f5e7ad;
+}
+
+#root > main:first-of-type::before {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 16px;
+  color: var(--dourado);
+  content: 'CONFEITARIA ARTESANAL';
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+#root > main:first-of-type h2 {
+  max-width: 700px;
+  margin-bottom: 14px;
+  text-align: left;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+#root > main:first-of-type p {
+  max-width: 650px;
+  margin: 0;
+  text-align: left;
+  font-size: clamp(0.98rem, 1.5vw, 1.08rem);
+}
+
+@media (max-width: 600px) {
+  #root > main:first-of-type {
+    padding: 20px 14px 38px;
+  }
+
+  #root > main:first-of-type::before {
+    margin-bottom: 14px;
+  }
+}
